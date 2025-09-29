@@ -10,7 +10,7 @@
     <form action="">
       <!-- email, password, fornavn, etternavn, telefon
          bilde, kjønn, bursdag, favorittdyr, favorittfarge -->
-      <fieldset>
+      <fieldset id="personalia">
         <legend>Register account</legend>
         <label for="first-name">First name</label>
         <br />
@@ -66,7 +66,7 @@
         <input type="submit" value="Enter the information" />
         <input type="reset" value="Reset the fields" />
       </fieldset>
-      <fieldset>
+      <fieldset id="other-info">
         <legend>Other information</legend>
         <label for="">Gender</label>
         <br />
@@ -106,6 +106,40 @@
         <label for="color">Favourite color</label>
         <br />
         <input type="color" name="color" id="" />
+      </fieldset>
+      <fieldset id="choices">
+        <legend>Make some choices</legend>
+        <label for="cars">Pick a car</label>
+        <br />
+        <select name="cars" id="cars">
+          <option value="empty" selected disabled>--</option>
+          <option value="volvo" id="volvo">Volvo</option>
+          <option value="toyota" id="toyota">Toyota</option>
+          <option value="honda" id="honda">Honda</option>
+          <option value="rolls-royce" id="rolls">Rolls Royce</option>
+          <option value="nissan" id="nissan">Nissan</option>
+        </select>
+        <br />
+        <label for="message">Type a message here</label>
+        <br />
+        <textarea
+          name="message"
+          id=""
+          rows="10"
+          cols="30"
+          placeholder="Write something here"
+        ></textarea>
+        <input type="submit" value="Submit your text" />
+        <br />
+        <input type="datetime-local" name="" id="" />
+        <input type="month" name="" id="" />
+        <br />
+        <label for="love-cats">How much do you love cats</label>
+        <br />
+        <input type="range" name="love-cats" id="love-cats" min="1" max="10" />
+        <br />
+        <input type="week" name="" id="" />
+        <input type="url" name="" id="" />
       </fieldset>
     </form>
   </body>
