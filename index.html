@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Html forms</title>
+  </head>
+  <body>
+    <form action="">
+      <!-- email, password, fornavn, etternavn, telefon
+         bilde, kjønn, bursdag, favorittdyr, favorittfarge -->
+      <fieldset>
+        <legend>Register account</legend>
+        <label for="first-name">First name</label>
+        <br />
+        <input
+          type="text"
+          name="first-name"
+          id=""
+          placeholder="Your first name"
+        />
+        <br />
+        <label for="last-name">Last name</label>
+        <br />
+        <input
+          type="text"
+          name="last-name"
+          id=""
+          placeholder="Your last name"
+        />
+        <br />
+        <label for="birthday">Your birthday</label>
+        <br />
+        <input type="date" name="birthday" id="" max="2012-01-01" />
+        <br />
+        <label for="email">Your email</label>
+        <br />
+        <input type="email" name="email" id="" placeholder="your@email.here" />
+        <br />
+        <label for="phone">Your phone number</label>
+        <br />
+        <input
+          type="tel"
+          name="phone"
+          placeholder="98765432"
+          pattern="[0-9]{8}"
+          required
+          id=""
+        />
+        <br />
+        <label for="password">Type a password</label>
+        <br />
+        <input
+          type="password"
+          name="password"
+          id=""
+          pattern="[a-z A-Z 0-9]{10}"
+        />
+        <br />
+        <label for="upload-file">Upload a picture</label>
+        <br />
+        <input type="file" name="upload-file" id="" />
+        <br />
+        <br />
+        <input type="submit" value="Enter the information" />
+        <input type="reset" value="Reset the fields" />
+      </fieldset>
+      <fieldset>
+        <legend>Other information</legend>
+        <label for="">Gender</label>
+        <br />
+        <input type="radio" name="gender" id="female" value="female" />
+        <label for="female">Female</label>
+        <br />
+        <input type="radio" name="gender" id="male" value="male" />
+        <label for="male">Male</label>
+        <br />
+        <input type="radio" name="gender" id="nonbinary" value="nonbinary" />
+        <label for="nonbinary">Nonbinary</label>
+        <br />
+        <input
+          type="radio"
+          name="gender"
+          id="unspecified"
+          value="unspecified"
+        />
+        <label for="unspecified">Unspecified</label>
+        <br />
+        <input
+          type="image"
+          src="./gender-identity.png"
+          alt="different gendered people"
+        />
+        <br />
+        <br />
+        <label for="">Your favourite animal</label>
+        <br />
+        <input type="checkbox" name="dog" id="dog" />
+        <label for="dog">Dog</label>
+        <br />
+        <input type="checkbox" name="cat" id="cat" />
+        <label for="cat">Cat</label>
+        <br />
+        <br />
+        <label for="color">Favourite color</label>
+        <br />
+        <input type="color" name="color" id="" />
+      </fieldset>
+    </form>
+  </body>
+</html>
